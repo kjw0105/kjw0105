@@ -10,11 +10,11 @@ I am interested in building reliable AI systems and solving real-world problems 
 
 ## Selected research
 
-| Project | Approach & results |
-| :--- | :--- |
-| [Autonomous Flight XAI Verification](https://kjw0105.github.io/projects/autonomous-xai.html) | SHAP, counterfactual search, YOLOv8 · TTFF 34.68s, 50.3% shorter than random search in the reported experiment |
-| [RO Membrane CIP Optimization](https://kjw0105.github.io/projects/ro-optimization.html) | Ridge, LSTM, Greedy, Tabu Search · up to 65.97% objective improvement in evaluated scenarios |
-| [Manufacturing Vibration Classification](https://kjw0105.github.io/projects/manufacturing-xgb.html) | Feature engineering, XGBoost, threshold analysis · NG Recall 0.915, PR-AUC 0.930 |
+| Project | Approach & results | Source |
+| :--- | :--- | :--- |
+| [Autonomous Flight XAI Verification](https://kjw0105.github.io/projects/autonomous-xai.html) | SHAP, counterfactual search, YOLOv8 · TTFF 34.68s, 50.3% shorter than random search in the reported experiment | [Team repository (kci)](https://github.com/JJUNHYEOK/Counterfactual-XAI-Verifier/tree/kci) |
+| [RO Membrane CIP Optimization](https://kjw0105.github.io/projects/ro-optimization.html) | Ridge, LSTM, Greedy, Tabu Search · up to 65.97% objective improvement in evaluated scenarios | [Team repository](https://github.com/Purdue2026/CIP) |
+| [Manufacturing Vibration Classification](https://kjw0105.github.io/projects/manufacturing-xgb.html) | Feature engineering, XGBoost, threshold analysis · NG Recall 0.915, PR-AUC 0.930 | Case study |
 
 ## Software projects
 
@@ -22,7 +22,8 @@ I am interested in building reliable AI systems and solving real-world problems 
 | :--- | :--- |
 | [Smart Safety Guardian](https://github.com/kjw0105/ai_x) | Industrial safety document verification prototype with rule-based checks and AI-assisted analysis |
 | [Pulse](https://github.com/kjw0105/pulse) | Location-based anonymous messaging MVP built with Flutter and Mapbox |
-| [Mood of Music](https://kjw0105.github.io/projects/mood-of-music.html) | Music discovery and personalized taste cards using JavaScript, Firebase and iTunes Search API |
+| [Mood of Music](https://github.com/kjw0105/mood_of_the_music) | Music discovery and personalized taste cards using JavaScript, Firebase and iTunes Search API · [Case study](https://kjw0105.github.io/projects/mood-of-music.html) |
+| [Politics Keyword Crawler](https://github.com/kjw0105/politics-crawler) | Python pipeline for collecting and sampling YouTube video and comment data for discourse research |
 
 ## Education & achievements
 

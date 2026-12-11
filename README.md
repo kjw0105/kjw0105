@@ -48,6 +48,8 @@ I am interested in building reliable AI systems and solving real-world problems 
 
 ## Currently learning
 
+[**Study repository**](https://github.com/kjw0105/study) — Algorithms, data structures and CS fundamentals.
+
 - Algorithms and computer science fundamentals
 - Applied AI engineering and data analysis
 - Cloud and security fundamentals

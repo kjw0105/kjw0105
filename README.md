@@ -25,6 +25,12 @@ I am interested in building reliable AI systems and solving real-world problems 
 | [Mood of Music](https://github.com/kjw0105/mood_of_the_music) | Music discovery and personalized taste cards using JavaScript, Firebase and iTunes Search API · [Case study](https://kjw0105.github.io/projects/mood-of-music.html) |
 | [Politics Keyword Crawler](https://github.com/kjw0105/politics-crawler) | Python pipeline for collecting and sampling YouTube video and comment data for discourse research |
 
+## Additional team project
+
+| Project | Description |
+| :--- | :--- |
+| [K League Transfer Simulator](https://github.com/Jo-0809/Database-project) | Team database project using MySQL, stored procedures, transactions and Streamlit |
+
 ## Education & achievements
 
 - Gyeongsang National University — Political Science / Software Engineering (double major)
